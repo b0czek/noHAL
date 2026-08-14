@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="./apps/desktop/assets/icon.svg" alt="NoHAL icon" width="160" />
 </p>
@@ -64,7 +66,7 @@ Desktop packaging is configured with `electron-builder`.
 pnpm dist:linux
 ```
 
-This produces Linux `AppImage` and `deb` artifacts for the desktop app.
+This produces Linux `AppImage` and `deb` artifacts for the desktop app. Note that `inkscape` is required to export the application icon from `assets/icon.svg` before packaging.
 
 ## Docs
 
